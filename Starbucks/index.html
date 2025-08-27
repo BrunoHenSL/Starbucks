@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Starbucks</title>
+</head>
+<body>
+    <div class="circulo"></div>
+    
+    <img src="./img/logo.png" alt="Starbucks">
+    
+    <div class="conteudo">
+        
+        <div class="caixa-texto">
+            <h1>Isto não é café</h1>
+            <h1>Isto é <span>Starbucks</span> </h1>
+            <p>A ideia é nunca perder a motivação para subir cada degrau rumo ao sucesso, por mais difícil que seja. E também não esquecer de agradecer pelas lições aprendidas em cada etapa da jornada.</p>
+            <button id="coffee">Cliq ue no sininho</button>
+        </div>
+        
+        <div class="caixa-imagem">
+            <img class="copostar" src="./img/img1.png" alt="copo-starbucks">
+        </div>
+
+    </div>
+        
+    <div class="menu">    
+        <img onclick="trocarCor('#017143'); trocarImagem('./img/img1.png')" class="botao-menu" src="./img/thumb1.png" alt="copinho">
+        <img onclick="trocarCor('#eb7495'); trocarImagem('./img/img2.png')" class="botao-menu" src="./img/thumb2.png" alt="copinho2">
+        <img onclick="trocarCor('#d752b1'); trocarImagem('./img/img3.png')" class="botao-menu" src="./img/thumb3.png" alt="copinho3">
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>
